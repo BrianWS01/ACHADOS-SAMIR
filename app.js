@@ -90,7 +90,7 @@
     $("slides").innerHTML = F.map((x, i) => `<article class="slide" aria-label="${i + 1} de ${F.length}">
       ${box(x, "im")}
       <div class="info"><div><h3>${esc(x.nome)}</h3><div class="pr">${x.preco ? `a partir de <b>${brl(x.preco)}</b>` : "Ver preço atual"}</div></div>
-      <a class="go" href="${esc(x.link)}" target="_blank" rel="noopener sponsored">Ver no Mercado Livre →</a></div></article>`).join("");
+      <a class="go" href="${esc(x.link)}" target="_blank" rel="noopener sponsored"><span class="lg">Ver no Mercado Livre</span><span class="sm">Ver oferta</span> →</a></div></article>`).join("");
     $("dots").innerHTML = F.map(() => "<i></i>").join("");
     $("dots").style.setProperty("--dur", DUR + "ms");
     go(0, false);
@@ -153,7 +153,7 @@
       ${box(x, "pic")}
       <div class="body"><span class="cat">${esc(x.categoria)}</span><h3>${esc(x.nome)}</h3>
         <div class="price">${x.preco ? `a partir de <b>${brl(x.preco)}</b>` : "Ver preço atual"}</div>
-        <a class="go" href="${esc(x.link)}" target="_blank" rel="noopener sponsored">Ver no Mercado Livre →</a>
+        <a class="go" href="${esc(x.link)}" target="_blank" rel="noopener sponsored"><span class="lg">Ver no Mercado Livre</span><span class="sm">Ver oferta</span> →</a>
       </div></article>`).join("")
       : `<div class="empty"><h3>Nenhum achado encontrado</h3><p>Tente outra palavra ou veja todas as categorias.</p></div>`;
     reveal($("grid"));
