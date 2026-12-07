@@ -5,44 +5,59 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Achados Laranja | Ofertas selecionadas do Mercado Livre</title>
 <meta name="description" content="Os melhores achados do Mercado Livre, escolhidos a dedo. Compre com segurança direto no Mercado Livre.">
-<meta name="theme-color" content="#ff6a00">
+<meta name="theme-color" content="#0f0d0c">
 <meta property="og:title" content="Achados Laranja">
 <meta property="og:description" content="Ofertas selecionadas do Mercado Livre, atualizadas todo dia.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/og.svg">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="logo" href="#inicio"><img src="assets/logo.svg" alt="" width="34" height="34"><span class="site-nome">Achados Laranja</span></a>
+<div class="ticker" aria-label="Ofertas em destaque"><div class="track" id="ticker"></div></div>
+
+<header class="top" id="top"><div class="wrap">
+  <a class="logo" href="#inicio"><img src="assets/logo.svg" alt="" width="30" height="30"><span class="site-nome">Achados Laranja</span></a>
+  <form class="search mini" id="f2" role="search"><input id="q2" type="search" placeholder="Buscar produto" aria-label="Buscar produto"></form>
   <nav><a href="#ofertas">Ofertas</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav>
 </div></header>
 
-<section class="hero band" id="inicio"><div class="wrap">
-  <div>
-    <h1>Os melhores achados do Mercado Livre, escolhidos a dedo</h1>
+<section class="hero" id="inicio"><div class="wrap">
+  <div class="intro">
+    <span class="kicker"><i class="dot"></i>Seleção de hoje renova em <b id="clock">--:--:--</b></span>
+    <h1>Os melhores achados do Mercado Livre, <em>escolhidos a dedo.</em></h1>
     <p>Todo dia separo produtos com bom preço e boa avaliação. Você clica, compra direto no Mercado Livre e tem a mesma garantia e entrega de sempre.</p>
     <form class="search" id="f" role="search"><input id="q" type="search" placeholder="Buscar fone, air fryer, garrafa…" aria-label="Buscar produto"><button>Buscar</button></form>
     <div class="trust"><span>Compra segura no Mercado Livre</span><span>Ofertas atualizadas</span><span>Frete grátis em muitos itens</span></div>
   </div>
-  <div class="art" aria-hidden="true"><img src="assets/hero.svg" alt=""></div>
+  <div class="stage">
+    <div class="slides" id="slides" aria-roledescription="carrossel" aria-label="Produtos em destaque"></div>
+    <div class="ctrl">
+      <button id="prev" aria-label="Anterior">←</button>
+      <div class="dots" id="dots"></div>
+      <button id="next" aria-label="Próximo">→</button>
+    </div>
+  </div>
 </div></section>
 
 <main class="band" id="ofertas"><div class="wrap">
-  <div class="chips" id="chips" role="toolbar" aria-label="Categorias"></div>
-  <div class="bar"><div><h2 id="ttl">Todos os achados</h2><small id="cnt">Carregando…</small></div>
-    <label>Ordenar <select id="ord"><option value="dest">Destaques</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label></div>
+  <div class="bar">
+    <div><h2 id="ttl">Todos os achados</h2><small id="cnt">Carregando…</small></div>
+    <label class="ord">Ordenar <select id="ord"><option value="dest">Destaques</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+  </div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Categorias"><span class="pill" id="pill"></span></div>
   <div class="grid" id="grid"></div>
 </div></main>
 
 <section class="how band" id="como"><div class="wrap">
-  <div><div class="n">1</div><h3>Escolha o achado</h3><p>Navegue pelas categorias ou busque o que você precisa.</p></div>
-  <div><div class="n">2</div><h3>Compre no Mercado Livre</h3><p>O botão leva direto ao anúncio oficial, com pagamento e entrega do Mercado Livre.</p></div>
-  <div><div class="n">3</div><h3>Receba em casa</h3><p>Mesma garantia e mesmo suporte de qualquer compra no Mercado Livre.</p></div>
+  <h2>Como funciona</h2>
+  <div class="steps">
+    <div class="rv"><b>01</b><h3>Escolha o achado</h3><p>Navegue pelas categorias ou busque o que você precisa.</p></div>
+    <div class="rv"><b>02</b><h3>Compre no Mercado Livre</h3><p>O botão leva direto ao anúncio oficial, com pagamento e entrega do Mercado Livre.</p></div>
+    <div class="rv"><b>03</b><h3>Receba em casa</h3><p>Mesma garantia e mesmo suporte de qualquer compra no Mercado Livre.</p></div>
+  </div>
 </div></section>
 
 <footer class="band" id="contato"><div class="wrap">
