@@ -13,19 +13,11 @@ window.SITE = {
   // Colunas da planilha (1ª linha): nome | categoria | preco | selo | link | imagem | destaque
   planilhaCSV: "",
 
-  // Produtos de exemplo (usados quando planilhaCSV estiver vazio ou falhar)
+  // Produtos do site (usados quando planilhaCSV estiver vazio ou falhar)
   exemplos: [
-    { nome: "Fone Bluetooth com cancelamento de ruído", categoria: "Eletrônicos", preco: 149.9, selo: "Mais vendido", link: "https://www.mercadolivre.com.br/", imagem: "", destaque: "sim" },
-    { nome: "Air Fryer 4L digital", categoria: "Casa e Cozinha", preco: 329, selo: "-35%", link: "https://www.mercadolivre.com.br/", imagem: "", destaque: "sim" },
-    { nome: "Garrafa térmica inox 1L", categoria: "Esporte", preco: 59.9, selo: "", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Smartwatch com monitor cardíaco", categoria: "Eletrônicos", preco: 199, selo: "-40%", link: "https://www.mercadolivre.com.br/", imagem: "", destaque: "sim" },
-    { nome: "Tênis de corrida leve", categoria: "Moda", preco: 189.9, selo: "Frete grátis", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Secador de cabelo 2000W íon", categoria: "Beleza", preco: 139.9, selo: "", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Mochila impermeável para notebook", categoria: "Moda", preco: 119, selo: "Mais vendido", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Kit 6 lâmpadas LED inteligentes", categoria: "Casa e Cozinha", preco: 89.9, selo: "", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Jogo de panelas antiaderente 5 peças", categoria: "Casa e Cozinha", preco: 249, selo: "-30%", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Blocos de montar 500 peças", categoria: "Brinquedos", preco: 79.9, selo: "", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Carregador turbo 33W USB-C", categoria: "Eletrônicos", preco: 49.9, selo: "Frete grátis", link: "https://www.mercadolivre.com.br/", imagem: "" },
-    { nome: "Caixa de som portátil à prova d'água", categoria: "Eletrônicos", preco: 169, selo: "", link: "https://www.mercadolivre.com.br/", imagem: "" }
+    { nome: "Garrafa Térmica Stanley AeroLight Flip Straw Black 473ml", categoria: "Garrafas e Copos", preco: "", selo: "Achadinho Stanley", link: "https://meli.la/1bwT3ET", imagem: "", destaque: "sim" },
+    { nome: "Ventilador WAP Flow Turbo 180W 8 Pás – Mesa e Parede", categoria: "Casa", preco: "", selo: "O calor chegou", link: "https://www.mercadolivre.com.br/ventilador-parede-mesa-8-pas-180w-wap-flow-turbo-wv01pr/p/MLB75010251?matt_tool_id=71935069&source=affiliate-profile&wid=MLB5095744569", imagem: "", destaque: "sim" },
+    { nome: "Árvore de Natal Premium 1,50m com 500 galhos", categoria: "Natal", preco: "", selo: "Achadinho de Natal", link: "https://meli.la/1dmQoto", imagem: "", destaque: "sim" },
+    { nome: "Guarda-sol para praia e piscina", categoria: "Verão", preco: "", selo: "Prepare-se para o verão", link: "https://meli.la/2MgmXQx", imagem: "", destaque: "sim" }
   ]
 };
