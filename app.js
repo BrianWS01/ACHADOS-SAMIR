@@ -65,7 +65,7 @@
     P = raw.map(fix).filter(x => x.nome && x.link);
     try { const c = localStorage.getItem("al-cat"); if (c) cat = c; } catch (e) {}
     if (!cats().includes(cat)) cat = "Todos";
-    ticker(); topo(); chips(); render();
+    ticker(); fan(); chips(); render();
   }
 
   // ---- faixa rolando ----
@@ -92,41 +92,6 @@
       <span class="fn">${esc(x.nome)}</span>
       <span class="fv">Ver oferta →</span></a>`).join("") +
       `<div class="stk"><b>${P.length}</b><span>achados<br>de hoje</span></div>`;
-  }
-
-  // ---- destaque: um produto por vez ----
-  const SPOT_MS = 4500;
-  let spI = 0, spT = null, spN = 0;
-  function spot() {
-    let F = P.filter(x => x.destaque);
-    if (!F.length) F = P;
-    F = F.slice(0, 6); spN = F.length;
-    $("spot").innerHTML = `<div class="sp-stage">${F.map((x, i) => `<a class="sp-item" data-i="${i}" href="${esc(x.link)}" target="_blank" rel="noopener sponsored" aria-hidden="${i ? "true" : "false"}" tabindex="${i ? -1 : 0}">
-        <div class="sp-pic${x.imagem ? "" : x.ilustracao ? " il" : " ph"}">${inner(x)}</div>
-        <div class="sp-info">${x.selo ? `<span class="sp-tag${isHot(x.selo) ? " hot" : ""}">${esc(x.selo)}</span>` : ""}
-          <span class="sp-cat">${esc(x.categoria)}</span><h3>${esc(x.nome)}</h3>
-          <span class="go">Ver no Mercado Livre →</span></div></a>`).join("")}</div>
-      <div class="sp-thumbs">${F.map((x, i) => `<button class="sp-th" data-i="${i}" aria-label="${esc(x.nome)}">
-        <span class="sp-mini${x.imagem ? "" : x.ilustracao ? " il" : " ph"}">${inner(x)}</span><i></i></button>`).join("")}</div>`;
-    $("spot").style.setProperty("--ms", SPOT_MS + "ms");
-    $("spot").addEventListener("click", e => { const b = e.target.closest(".sp-th"); if (b) spGo(+b.dataset.i); });
-    $("spot").addEventListener("mouseenter", () => { $("spot").classList.add("hold"); clearTimeout(spT); });
-    $("spot").addEventListener("mouseleave", () => { $("spot").classList.remove("hold"); spNext(); });
-    spGo(0);
-  }
-  function spGo(i) {
-    spI = (i + spN) % spN;
-    $("spot").querySelectorAll(".sp-item").forEach((el, k) => { const on = k === spI; el.classList.toggle("on", on); el.setAttribute("aria-hidden", !on); el.tabIndex = on ? 0 : -1; });
-    $("spot").querySelectorAll(".sp-th").forEach((el, k) => { el.classList.remove("on"); void el.offsetWidth; el.classList.toggle("on", k === spI); });
-    spNext();
-  }
-  function spNext() { clearTimeout(spT); if (!calm && spN > 1 && !$("spot").classList.contains("hold")) spT = setTimeout(() => spGo(spI + 1), SPOT_MS); }
-
-  function topo() {
-    const m = new URLSearchParams(location.search).get("topo") || S.topo || "vitrine";
-    const d = m === "destaque";
-    $("fan").hidden = d; $("spot").hidden = !d;
-    d ? spot() : fan();
   }
 
   // ---- categorias com pílula deslizante ----

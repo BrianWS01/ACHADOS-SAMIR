@@ -71,33 +71,6 @@ header.small .search.mini{opacity:1;pointer-events:auto;transform:none}
 .stk b{font:800 38px/1 Sora;color:var(--or2)}
 .stk span{font:700 12px/1.2 Manrope;margin-top:4px}
 
-/* destaque */
-.spot[hidden],.fan[hidden]{display:none}
-.spot{max-width:460px;width:100%;justify-self:end}
-.sp-stage{display:grid;background:#fff;color:#141110;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(70,20,0,.6)}
-.sp-item{grid-area:1/1;display:grid;grid-template-rows:auto auto;text-decoration:none;color:inherit;opacity:0;visibility:hidden;transform:scale(.98);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1),visibility 0s .7s}
-.sp-item.on{opacity:1;visibility:visible;transform:none;transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
-.sp-pic{aspect-ratio:4/3;display:grid;place-items:center;background:#fff;overflow:hidden}
-.spot .sp-pic img{width:100%;height:100%;object-fit:contain!important;padding:18px!important;transition:transform 4.5s ease-out}
-.spot .sp-item.on .sp-pic img{transform:scale(1.05)}
-.sp-info{padding:6px 24px 24px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
-.sp-tag{background:#141110;color:#fff;font:700 12px Manrope;padding:5px 12px;border-radius:999px}
-.sp-tag.hot{background:var(--hot)}
-.sp-cat{font-size:12px;font-weight:700;color:#8a7f78;text-transform:uppercase;letter-spacing:.06em;margin-top:4px}
-.sp-info h3{font-size:clamp(19px,2vw,24px);line-height:1.2;font-weight:700;min-height:2.4em}
-.sp-info .go{margin-top:8px}
-.sp-thumbs{display:flex;gap:10px;margin-top:16px;justify-content:center}
-.sp-th{position:relative;width:58px;height:58px;border-radius:14px;border:2px solid transparent;background:#fff;padding:0;overflow:hidden;opacity:.6;transition:opacity .25s,border-color .25s,transform .25s}
-.sp-th:hover{opacity:1;transform:translateY(-2px)}
-.sp-th.on{opacity:1;border-color:#141110}
-.sp-mini{display:grid;place-items:center;width:100%;height:100%}
-.spot .sp-mini img{width:100%;height:100%;object-fit:contain!important;padding:4px!important}
-.sp-mini>span[role=img]{font-size:22px!important}
-.sp-th i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--or);transform:scaleX(0);transform-origin:left}
-.sp-th.on i{animation:fill var(--ms,4.5s) linear forwards}
-.hold .sp-th.on i{animation-play-state:paused}
-@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-
 /* placeholder (produto sem foto) */
 .il img,img[src^="assets/produtos/"]{padding:0!important;object-fit:cover}
 .ph{background:linear-gradient(135deg,var(--card2),var(--card))!important}
@@ -160,6 +133,6 @@ footer .soc{display:flex;gap:10px;flex-wrap:wrap;align-content:start}
 footer .soc a{text-decoration:none;border:1px solid rgba(255,255,255,.18);padding:10px 16px;border-radius:12px;font-weight:600;transition:.2s}
 footer .soc a:hover{border-color:var(--or);color:#fff}
 
-@media(max-width:860px){.spot{justify-self:center}.hero .wrap,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}.search.mini{margin-left:auto}.fan{height:560px;max-width:440px;width:100%;margin:0 auto}}
+@media(max-width:860px){.hero .wrap,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}.search.mini{margin-left:auto}.fan{height:560px;max-width:440px;width:100%;margin:0 auto}}
 @media(max-width:520px){.fan{height:470px}.fc{width:47%;padding:8px 8px 10px}.fn{font-size:12px}.f0{--r:-4deg;left:0;top:0}.f1{--r:4deg;right:0;left:auto;top:18px}.f2{--r:3deg;left:0;bottom:12px}.f3{--r:-3deg;right:0;bottom:0}.stk{width:78px;height:78px}.stk b{font-size:26px}.stk span{font-size:10px}header.top .logo{font-size:17px;flex:0 1 auto}header.top .logo img{width:26px;height:26px}.search.mini{display:none}.hero h1{font-size:32px}.search button{padding:0 16px}.bar{align-items:start}.chips{width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.body{padding:12px}.body h3{font-size:15px}.price b{font-size:19px}.card .go{font-size:14px;padding:10px 8px;white-space:nowrap}.card .go .lg{display:none}.card .go .sm{display:inline}.pic img{padding:12px}.tag{top:8px;left:8px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
