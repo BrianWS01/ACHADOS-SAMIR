@@ -2,7 +2,7 @@
 //  CONFIGURAÇÃO DO SITE — edite só este arquivo
 // ============================================================
 window.SITE = {
-  nome: "Achados Laranja",
+  nome: "Achadinhos do Brimo Samir",
   whatsapp: "5500000000000",        // DDI + DDD + número, só dígitos
   whatsappTexto: "(00) 00000-0000",
   instagram: "achadoslaranja",      // sem @

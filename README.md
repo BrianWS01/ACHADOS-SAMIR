@@ -1,4 +1,4 @@
-# Achados Laranja
+# Achadinhos do Brimo Samir
 
 Catálogo de produtos de afiliado do Mercado Livre. Site estático (HTML + CSS + JS), sem build.
 
