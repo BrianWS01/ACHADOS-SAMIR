@@ -35,14 +35,20 @@
   const num = v => typeof v === "number" ? v : parseFloat(String(v).replace(/[^\d,.-]/g, "").replace(/\.(?=\d{3}(\D|$))/g, "").replace(",", ".")) || 0;
   const fix = (x, k) => ({
     k, nome: x.nome || "", categoria: x.categoria || "Outros", preco: num(x.preco),
-    selo: x.selo || "", link: safeUrl(x.link), imagem: safeImg(x.imagem),
+    selo: x.selo || "", link: safeUrl(x.link), imagem: safeImg(x.imagem), ilustracao: safeImg(x.ilustracao),
     destaque: /^(s|sim|x|1|true)$/i.test(String(x.destaque || "").trim())
   });
   const isHot = s => /^-?\d+%|oferta|rel[aâ]mpago/i.test(s);
-  const inner = x => x.imagem
-    ? `<img src="${esc(x.imagem)}" alt="${esc(x.nome)}" loading="lazy" referrerpolicy="no-referrer">`
+  const img = (src, x) => `<img src="${esc(src)}" alt="${esc(x.nome)}" loading="lazy" referrerpolicy="no-referrer"${x.imagem && x.ilustracao ? ` data-res="${esc(x.ilustracao)}"` : ""}>`;
+  const inner = x => (x.imagem || x.ilustracao)
+    ? img(x.imagem || x.ilustracao, x)
     : `<span role="img" aria-label="${esc(x.nome)}">${esc(x.nome.trim()[0] || "?")}</span>`;
-  const box = (x, cls) => `<div class="${cls}${x.imagem ? (x.imagem.startsWith("assets/") ? " il" : "") : " ph"}">${tag(x)}${inner(x)}</div>`;
+  const box = (x, cls) => `<div class="${cls}${x.imagem ? "" : x.ilustracao ? " il" : " ph"}">${tag(x)}${inner(x)}</div>`;
+  // foto oficial falhou -> usa a ilustração de reserva
+  document.addEventListener("error", e => {
+    const t = e.target;
+    if (t.tagName === "IMG" && t.dataset.res) { t.src = t.dataset.res; delete t.dataset.res; t.parentElement.classList.add("il"); }
+  }, true);
   const tag = x => x.selo ? `<span class="tag${isHot(x.selo) ? " hot" : ""}">${esc(x.selo)}</span>` : "";
 
   let P = [], cat = "Todos", q = "";
