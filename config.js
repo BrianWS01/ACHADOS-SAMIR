@@ -4,6 +4,9 @@
 window.SITE = {
   nome: "Achadinhos do Brimo Samir",
 
+  // Visual do topo: "vitrine" (cards flutuando) ou "destaque" (um produto por vez)
+  topo: "vitrine",
+
   // Planilha do Google publicada como CSV:
   // Arquivo > Compartilhar > Publicar na Web > (aba) > Valores separados por vírgula (.csv)
   // Cole aqui o link gerado. Deixe "" para usar os produtos de exemplo abaixo.
