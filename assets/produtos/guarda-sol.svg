@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6d1"/><stop offset="1" stop-color="#fff7f0"/></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d6a8"/><stop offset="1" stop-color="#eec48c"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sky)"/>
+  <circle cx="318" cy="84" r="34" fill="#ffb02e"/><circle cx="318" cy="84" r="50" fill="#ffb02e" opacity=".18"/>
+  <path d="M0 300 Q120 280 220 296 T400 290 V400 H0 Z" fill="url(#sand)"/>
+  <ellipse cx="214" cy="322" rx="120" ry="16" fill="#c98a3d" opacity=".35"/>
+  <!-- haste -->
+  <path d="M194 120 L222 330" stroke="#2a2a2d" stroke-width="7" stroke-linecap="round"/>
+  <!-- cúpula com gomos -->
+  <g transform="rotate(-8 196 132)">
+    <path d="M56 160 Q196 20 336 160 Z" fill="#ff6a00"/>
+    <path d="M196 54 Q150 90 126 160 H164 Q172 90 196 54 Z" fill="#fff"/>
+    <path d="M196 54 Q228 90 236 160 H274 Q250 90 196 54 Z" fill="#fff"/>
+    <path d="M56 160 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0 q17.5 14 35 0" fill="#e35d00"/>
+    <circle cx="196" cy="50" r="7" fill="#2a2a2d"/>
+  </g>
+  <!-- cadeira -->
+  <path d="M250 330 l40 -50 h36 l-28 50" fill="none" stroke="#2a2a2d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M288 284 l-30 46 h34 l26 -46 z" fill="#ff8f2e" opacity=".9"/>
+</svg>

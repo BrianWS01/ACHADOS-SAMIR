@@ -5,16 +5,12 @@
   const brl = v => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
   const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+  const safeImg = u => /^https?:\/\//i.test(u || "") || /^assets\/[\w\/.-]+$/.test(u || "") ? u : "";
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // ---- dados do site ----
   document.querySelectorAll(".site-nome").forEach(e => (e.textContent = S.nome));
   $("ano").textContent = new Date().getFullYear();
-  const wa = "https://wa.me/" + S.whatsapp;
-  $("wa-float").href = $("lnk-wa").href = wa;
-  $("lnk-wa").textContent = "WhatsApp " + S.whatsappTexto;
-  $("lnk-ig").href = "https://instagram.com/" + S.instagram;
-  $("lnk-ig").textContent = "Instagram @" + S.instagram;
 
   // ---- CSV simples (aceita aspas e vírgulas dentro de aspas) ----
   function parseCSV(txt) {
@@ -39,14 +35,14 @@
   const num = v => typeof v === "number" ? v : parseFloat(String(v).replace(/[^\d,.-]/g, "").replace(/\.(?=\d{3}(\D|$))/g, "").replace(",", ".")) || 0;
   const fix = (x, k) => ({
     k, nome: x.nome || "", categoria: x.categoria || "Outros", preco: num(x.preco),
-    selo: x.selo || "", link: safeUrl(x.link), imagem: safeUrl(x.imagem),
+    selo: x.selo || "", link: safeUrl(x.link), imagem: safeImg(x.imagem),
     destaque: /^(s|sim|x|1|true)$/i.test(String(x.destaque || "").trim())
   });
   const isHot = s => /^-?\d+%|oferta|rel[aâ]mpago/i.test(s);
   const inner = x => x.imagem
     ? `<img src="${esc(x.imagem)}" alt="${esc(x.nome)}" loading="lazy" referrerpolicy="no-referrer">`
     : `<span role="img" aria-label="${esc(x.nome)}">${esc(x.nome.trim()[0] || "?")}</span>`;
-  const box = (x, cls) => `<div class="${cls}${x.imagem ? "" : " ph"}">${tag(x)}${inner(x)}</div>`;
+  const box = (x, cls) => `<div class="${cls}${x.imagem ? (x.imagem.startsWith("assets/") ? " il" : "") : " ph"}">${tag(x)}${inner(x)}</div>`;
   const tag = x => x.selo ? `<span class="tag${isHot(x.selo) ? " hot" : ""}">${esc(x.selo)}</span>` : "";
 
   let P = [], cat = "Todos", q = "";
