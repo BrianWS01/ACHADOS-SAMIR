@@ -73,7 +73,7 @@ header.small .search.mini{opacity:1;pointer-events:auto;transform:none}
 @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
 /* placeholder (produto sem foto) */
-.il img{padding:0!important;object-fit:cover}
+.il img,img[src^="assets/produtos/"]{padding:0!important;object-fit:cover}
 .ph{background:linear-gradient(135deg,var(--card2),var(--card))!important}
 .ph>span[role=img]{font:800 clamp(48px,8vw,96px) Sora;color:var(--or);opacity:.85;letter-spacing:-.04em}
 .slide .ph{background:linear-gradient(135deg,#2a2320,#1a1614)!important}
