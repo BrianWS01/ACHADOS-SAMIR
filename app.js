@@ -105,7 +105,7 @@
   function pill() {
     const a = $("chips").querySelector('[aria-pressed="true"]'), p = $("pill");
     if (!a) return;
-    p.style.left = a.offsetLeft + "px"; p.style.width = a.offsetWidth + "px";
+    p.style.left = a.offsetLeft + "px"; p.style.width = a.offsetWidth + "px"; p.style.top = a.offsetTop + "px"; p.style.height = a.offsetHeight + "px";
   }
   addEventListener("resize", pill);
   document.fonts?.ready.then(pill);

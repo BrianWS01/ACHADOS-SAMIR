@@ -91,7 +91,7 @@ header.small .search.mini{opacity:1;pointer-events:auto;transform:none}
 select{font:16px Manrope;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
 .chips{position:relative;display:flex;gap:4px;overflow-x:auto;padding:4px;margin-bottom:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;scrollbar-width:none;width:max-content;max-width:100%}
 .chips::-webkit-scrollbar{display:none}
-.pill{position:absolute;top:4px;bottom:4px;left:0;width:0;background:var(--ink);border-radius:10px;transition:left .3s cubic-bezier(.3,.7,.2,1),width .3s cubic-bezier(.3,.7,.2,1)}
+.pill{position:absolute;top:4px;left:0;width:0;background:var(--ink);border-radius:10px;transition:left .3s cubic-bezier(.3,.7,.2,1),width .3s cubic-bezier(.3,.7,.2,1)}
 .chip{position:relative;z-index:1;flex:none;border:0;background:transparent;color:var(--mute);font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px;min-height:44px;transition:color .25s}
 .chip[aria-pressed=true]{color:var(--bg)}
 .chip:hover{color:var(--ink)}.chip[aria-pressed=true]:hover{color:var(--bg)}
@@ -136,3 +136,4 @@ footer .soc a:hover{border-color:var(--or);color:#fff}
 @media(max-width:860px){.hero .wrap,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}.search.mini{margin-left:auto}.fan{height:560px;max-width:440px;width:100%;margin:0 auto}}
 @media(max-width:520px){.fan{height:470px}.fc{width:47%;padding:8px 8px 10px}.fn{font-size:12px}.f0{--r:-4deg;left:0;top:0}.f1{--r:4deg;right:0;left:auto;top:18px}.f2{--r:3deg;left:0;bottom:12px}.f3{--r:-3deg;right:0;bottom:0}.stk{width:78px;height:78px}.stk b{font-size:26px}.stk span{font-size:10px}header.top .logo{font-size:17px;flex:0 1 auto}header.top .logo img{width:26px;height:26px}.search.mini{display:none}.hero h1{font-size:32px}.search button{padding:0 16px}.bar{align-items:start}.chips{width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.body{padding:12px}.body h3{font-size:15px}.price b{font-size:19px}.card .go{font-size:14px;padding:10px 8px;white-space:nowrap}.card .go .lg{display:none}.card .go .sm{display:inline}.pic img{padding:12px}.tag{top:8px;left:8px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(min-width:861px){.chips{flex-wrap:wrap}}
