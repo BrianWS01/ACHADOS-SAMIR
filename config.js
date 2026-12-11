@@ -40,6 +40,12 @@ window.SITE = {
     { nome: "Headset Gamer Sem Fio Redragon H510-PRO com LED", categoria: "Games", preco: "", selo: "", link: "https://meli.la/2znCEYA", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_685800-MLA95634757877_102025-V.webp", ilustracao: "" },
     { nome: "Fone Bluetooth 5.4 Kaidi KD780 TWS – Branco", categoria: "Eletrônicos", preco: "", selo: "", link: "https://meli.la/1nzhqPU", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_827212-MLB104466894488_012026-V.webp", ilustracao: "" },
     { nome: "Fone Bluetooth JBL Wave Buds 2 TWS – Azul", categoria: "Eletrônicos", preco: "", selo: "", link: "https://meli.la/2mvCN1k", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_811984-MLA99445406304_112025-V.webp", ilustracao: "" },
-    { nome: "Tenda Cercado Dobrável para Cães e Gatos – Cinza G", categoria: "Pet", preco: "", selo: "", link: "https://meli.la/2tQN8vc", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_979817-MLB111841998060_062026-V.webp", ilustracao: "" }
+    { nome: "Tenda Cercado Dobrável para Cães e Gatos – Cinza G", categoria: "Pet", preco: "", selo: "", link: "https://meli.la/2tQN8vc", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_979817-MLB111841998060_062026-V.webp", ilustracao: "" },
+    { nome: "Mouse Gamer Redragon Cobra M711 RGB 12.400 DPI", categoria: "Games", preco: "", selo: "Mais vendido", link: "https://meli.la/1q7DKa7", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_898286-MLA95664298408_102025-V.webp", ilustracao: "" },
+    { nome: "Mouse Gamer Exbom RGB 3200 DPI 7 Botões", categoria: "Games", preco: "", selo: "", link: "https://meli.la/1Yxmbho", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_969238-MLA117004825152_102026-V.webp", ilustracao: "" },
+    { nome: "Teclado Titanis USB com Fio ABNT2", categoria: "Informática", preco: "", selo: "Mais vendido", link: "https://meli.la/2aPqdR5", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_714792-MLA99598037550_122025-V.webp", ilustracao: "" },
+    { nome: "Kit Teclado e Mouse Maxprint USB ABNT2 – Preto", categoria: "Informática", preco: "", selo: "", link: "https://meli.la/1Z3RhNH", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_999816-MLA100069122229_122025-V.webp", ilustracao: "" },
+    { nome: "Kit Teclado e Mouse Sem Fio ABNT2 2.4GHz", categoria: "Informática", preco: "", selo: "Mais vendido", link: "https://meli.la/1RTQ6sv", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_653951-MLA120757791447_112026-V.webp", ilustracao: "" },
+    { nome: "Teclado Gamer Gurumania Semimecânico RGB", categoria: "Games", preco: "", selo: "Mais vendido", link: "https://meli.la/27N4PJ9", imagem: "https://http2.mlstatic.com/D_Q_NP_2X_664235-MLA112022117474_062026-V.webp", ilustracao: "" }
   ]
 };
